@@ -1,0 +1,18 @@
+{
+  "name": "lou-criteria-api",
+  "version": "2.0.0",
+  "description": "判据查询 API - T算子+漏框架结构化判据数据库",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "criteria",
+    "decision-framework",
+    "cognitive-tools",
+    "漏框架",
+    "T算子"
+  ],
+  "license": "MIT"
+}

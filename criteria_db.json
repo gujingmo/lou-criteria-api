@@ -1,0 +1,3409 @@
+{
+  "meta": {
+    "version": "2.0",
+    "created": "2026-07-05",
+    "source": "opertor_criteria.json + T算子判据调用图_20260704.md",
+    "total_cards": 14,
+    "total_criteria": 164,
+    "total_edges": 13,
+    "total_nodes": 20,
+    "description": "标准化T算子判据数据库（含调用图S/O分层信息）"
+  },
+  "criteria": [
+    {
+      "id": "card_01_C1-A",
+      "original_id": "C1-A",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "域间映射的完备性判据",
+      "description": "方向诊断判据：域间映射的完备性判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C1-B",
+      "original_id": "C1-B",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "命名依赖的系统诊断判据",
+      "description": "方向诊断判据：命名依赖的系统诊断判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "启动判据",
+        "依赖"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C1-C",
+      "original_id": "C1-C",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "双视角诊断的奈奎斯特判据",
+      "description": "方向诊断判据：双视角诊断的奈奎斯特判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C1-D",
+      "original_id": "C1-D",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "表征快慢双轨判据",
+      "description": "方向诊断判据：表征快慢双轨判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C2-A",
+      "original_id": "C2-A",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "母算子·根因追踪判据",
+      "description": "方向诊断判据：母算子·根因追踪判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据",
+        "根因"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C2-B",
+      "original_id": "C2-B",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "信道控制判据（塞兑闭门）",
+      "description": "方向诊断判据：信道控制判据（塞兑闭门）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C3-A",
+      "original_id": "C3-A",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "知-自知误差判据",
+      "description": "方向诊断判据：知-自知误差判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C3-B",
+      "original_id": "C3-B",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "自胜·内部限制突破判据",
+      "description": "方向诊断判据：自胜·内部限制突破判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C3-C",
+      "original_id": "C3-C",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "死而不亡者寿·价值延续判据",
+      "description": "方向诊断判据：死而不亡者寿·价值延续判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C4-A",
+      "original_id": "C4-A",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "满足阈值判据",
+      "description": "方向诊断判据：满足阈值判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "启动判据",
+        "阈值"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C4-B",
+      "original_id": "C4-B",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "过度投入预警判据",
+      "description": "方向诊断判据：过度投入预警判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C5-A",
+      "original_id": "C5-A",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "结构推断判据",
+      "description": "方向诊断判据：结构推断判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据",
+        "结构"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_01_C5-B",
+      "original_id": "C5-B",
+      "card_id": "card_01",
+      "card_name": "方向诊断",
+      "type": "direction",
+      "name": "惚恍信号解读判据",
+      "description": "方向诊断判据：惚恍信号解读判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "direction",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "direction"
+    },
+    {
+      "id": "card_02_C6-A",
+      "original_id": "C6-A",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "评价体系的反身性陷阱判据",
+      "description": "偏差校准判据：评价体系的反身性陷阱判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据",
+        "自反性"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C6-B",
+      "original_id": "C6-B",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "共轭边界推导判据",
+      "description": "偏差校准判据：共轭边界推导判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C6-C",
+      "original_id": "C6-C",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "不占有-不消耗判据",
+      "description": "偏差校准判据：不占有-不消耗判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据",
+        "代价"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C6-D",
+      "original_id": "C6-D",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "元层干预选择判据",
+      "description": "偏差校准判据：元层干预选择判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C7-A",
+      "original_id": "C7-A",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "感知饱和度判据",
+      "description": "偏差校准判据：感知饱和度判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据",
+        "饱和",
+        "感知"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C7-B",
+      "original_id": "C7-B",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "感知阈值漂移判据",
+      "description": "偏差校准判据：感知阈值漂移判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据",
+        "阈值",
+        "感知"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C7-C",
+      "original_id": "C7-C",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "难得之货的行为畸变判据",
+      "description": "偏差校准判据：难得之货的行为畸变判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C8-A",
+      "original_id": "C8-A",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "外部评价依赖度判据",
+      "description": "偏差校准判据：外部评价依赖度判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据",
+        "依赖"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C8-B",
+      "original_id": "C8-B",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "角色解耦判据（无身-无患）",
+      "description": "偏差校准判据：角色解耦判据（无身-无患）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C8-C",
+      "original_id": "C8-C",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "可托付判据",
+      "description": "偏差校准判据：可托付判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C9-A",
+      "original_id": "C9-A",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "为学vs为道分配判据",
+      "description": "偏差校准判据：为学vs为道分配判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "启动判据",
+        "分配"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C9-B",
+      "original_id": "C9-B",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "损之又损——认知冗余清理判据",
+      "description": "偏差校准判据：损之又损——认知冗余清理判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "启动判据",
+        "冗余"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C9-C",
+      "original_id": "C9-C",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "取天下常以无事——治理的\"无事\"判据",
+      "description": "偏差校准判据：取天下常以无事——治理的\"无事\"判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C10-A",
+      "original_id": "C10-A",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "知不知 vs 不知知判据",
+      "description": "偏差校准判据：知不知 vs 不知知判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C10-B",
+      "original_id": "C10-B",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "病病=不病——认知缺点的治疗",
+      "description": "偏差校准判据：病病=不病——认知缺点的治疗",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C11-A",
+      "original_id": "C11-A",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "三层接受度判据",
+      "description": "偏差校准判据：三层接受度判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_02_C11-B",
+      "original_id": "C11-B",
+      "card_id": "card_02",
+      "card_name": "偏差校准",
+      "type": "calibration",
+      "name": "明道若昧——反向表现判据",
+      "description": "偏差校准判据：明道若昧——反向表现判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "calibration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "calibration"
+    },
+    {
+      "id": "card_03_C12-A",
+      "original_id": "C12-A",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "饱和度信号检测判据",
+      "description": "饱和预警判据：饱和度信号检测判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据",
+        "饱和"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C12-B",
+      "original_id": "C12-B",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "S曲线拐点检测判据",
+      "description": "饱和预警判据：S曲线拐点检测判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C12-C",
+      "original_id": "C12-C",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "功遂身退——退出决策判据",
+      "description": "饱和预警判据：功遂身退——退出决策判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "操作判据",
+        "退出"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C13-A",
+      "original_id": "C13-A",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "空状态空间利用率判据",
+      "description": "饱和预警判据：空状态空间利用率判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C13-B",
+      "original_id": "C13-B",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "深层结构判断判据",
+      "description": "饱和预警判据：深层结构判断判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "操作判据",
+        "结构"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C13-C",
+      "original_id": "C13-C",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "界面平滑化判据（挫锐解纷）",
+      "description": "饱和预警判据：界面平滑化判据（挫锐解纷）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C14-A",
+      "original_id": "C14-A",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "赤子冗余度判据",
+      "description": "饱和预警判据：赤子冗余度判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据",
+        "冗余"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C14-B",
+      "original_id": "C14-B",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "物壮则老——过度优化的警戒判据",
+      "description": "饱和预警判据：物壮则老——过度优化的警戒判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "操作判据",
+        "优化"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C15-A",
+      "original_id": "C15-A",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "伸展饱和判据",
+      "description": "饱和预警判据：伸展饱和判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据",
+        "饱和"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C15-B",
+      "original_id": "C15-B",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "余食赘行——冗余损耗判据",
+      "description": "饱和预警判据：余食赘行——冗余损耗判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据",
+        "冗余",
+        "代价"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C16-A",
+      "original_id": "C16-A",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "柔度检测判据",
+      "description": "饱和预警判据：柔度检测判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_03_C16-B",
+      "original_id": "C16-B",
+      "card_id": "card_03",
+      "card_name": "饱和预警",
+      "type": "saturation",
+      "name": "强大处下/柔弱处上——位置反转判据",
+      "description": "饱和预警判据：强大处下/柔弱处上——位置反转判据",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L1",
+      "tags": [
+        "saturation",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "saturation"
+    },
+    {
+      "id": "card_04_C17-A",
+      "original_id": "C17-A",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "迂回路径最优性判据",
+      "description": "策略选择判据：迂回路径最优性判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C17-B",
+      "original_id": "C17-B",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "少则得多则惑——选择冗余判据",
+      "description": "策略选择判据：少则得多则惑——选择冗余判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据",
+        "冗余"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C17-C",
+      "original_id": "C17-C",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "隐性影响力判据（不自见故明）",
+      "description": "策略选择判据：隐性影响力判据（不自见故明）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C18-A",
+      "original_id": "C18-A",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "自生性损耗率判据",
+      "description": "策略选择判据：自生性损耗率判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据",
+        "代价"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C18-B",
+      "original_id": "C18-B",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "三宝反转——慈勇俭广后先",
+      "description": "策略选择判据：三宝反转——慈勇俭广后先",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C18-C",
+      "original_id": "C18-C",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "四不判据（不武/不怒/不与/不争）",
+      "description": "策略选择判据：四不判据（不武/不怒/不与/不争）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C18-D",
+      "original_id": "C18-D",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "主vs客——主动与被动策略判据",
+      "description": "策略选择判据：主vs客——主动与被动策略判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C18-E",
+      "original_id": "C18-E",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "勇敢的边界判据",
+      "description": "策略选择判据：勇敢的边界判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C19-A",
+      "original_id": "C19-A",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "柔穿坚——非强制影响力判据",
+      "description": "策略选择判据：柔穿坚——非强制影响力判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C19-B",
+      "original_id": "C19-B",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "不言无为——最小传播判据",
+      "description": "策略选择判据：不言无为——最小传播判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C20-A",
+      "original_id": "C20-A",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "朴-器阈值判据",
+      "description": "策略选择判据：朴-器阈值判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据",
+        "阈值"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C20-B",
+      "original_id": "C20-B",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "微明——弱小信号的识别判据",
+      "description": "策略选择判据：微明——弱小信号的识别判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C20-C",
+      "original_id": "C20-C",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "后发优势判据",
+      "description": "策略选择判据：后发优势判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C21-A",
+      "original_id": "C21-A",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "生存概率分布判据",
+      "description": "策略选择判据：生存概率分布判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C21-B",
+      "original_id": "C21-B",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "无以易之——不可替代性判据",
+      "description": "策略选择判据：无以易之——不可替代性判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_04_C21-C",
+      "original_id": "C21-C",
+      "card_id": "card_04",
+      "card_name": "策略选择",
+      "type": "strategy",
+      "name": "既以为人己愈有——反向积累判据",
+      "description": "策略选择判据：既以为人己愈有——反向积累判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "strategy",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "strategy"
+    },
+    {
+      "id": "card_05_C13-A",
+      "original_id": "C13-A",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "空状态空间利用率判据",
+      "description": "弹性检测判据：空状态空间利用率判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C22-A",
+      "original_id": "C22-A",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "五层扩展的扎根深度判据",
+      "description": "弹性检测判据：五层扩展的扎根深度判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C22-B",
+      "original_id": "C22-B",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "以X观X——层级内参照判据",
+      "description": "弹性检测判据：以X观X——层级内参照判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C23-A",
+      "original_id": "C23-A",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "冬涉川——风险警觉度判据",
+      "description": "弹性检测判据：冬涉川——风险警觉度判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据",
+        "风险"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C23-B",
+      "original_id": "C23-B",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "浊以静之徐清——系统清理判据",
+      "description": "弹性检测判据：浊以静之徐清——系统清理判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C23-C",
+      "original_id": "C23-C",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "蔽而新成——预留空间的更新判据",
+      "description": "弹性检测判据：蔽而新成——预留空间的更新判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C14-A",
+      "original_id": "C14-A",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "赤子冗余度判据（弹性版）",
+      "description": "弹性检测判据：赤子冗余度判据（弹性版）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据",
+        "冗余"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_05_C14-B",
+      "original_id": "C14-B",
+      "card_id": "card_05",
+      "card_name": "弹性检测",
+      "type": "resilience",
+      "name": "物壮则老——过度优化警戒（弹性版）",
+      "description": "弹性检测判据：物壮则老——过度优化警戒（弹性版）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "resilience",
+        "操作判据",
+        "优化"
+      ],
+      "weight": 0.5,
+      "domain": "resilience"
+    },
+    {
+      "id": "card_06_C24-A",
+      "original_id": "C24-A",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "制度层级退化判据",
+      "description": "治理诊断判据：制度层级退化判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "制度"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C24-B",
+      "original_id": "C24-B",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "处其实不居其华——实质vs表象判据",
+      "description": "治理诊断判据：处其实不居其华——实质vs表象判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C25-A",
+      "original_id": "C25-A",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "激励结构噪声判据",
+      "description": "治理诊断判据：激励结构噪声判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "噪声",
+        "结构",
+        "激励"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C25-B",
+      "original_id": "C25-B",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "稀缺感知管理判据",
+      "description": "治理诊断判据：稀缺感知管理判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "感知"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C25-C",
+      "original_id": "C25-C",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "虚-实平衡判据",
+      "description": "治理诊断判据：虚-实平衡判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C26-A",
+      "original_id": "C26-A",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "系统偏差诊断判据",
+      "description": "治理诊断判据：系统偏差诊断判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C26-B",
+      "original_id": "C26-B",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "补偿信号诊断判据",
+      "description": "治理诊断判据：补偿信号诊断判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C26-C",
+      "original_id": "C26-C",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "治理双模切换判据",
+      "description": "治理诊断判据：治理双模切换判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C26-D",
+      "original_id": "C26-D",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "闷闷 vs 察察——治理精度判据",
+      "description": "治理诊断判据：闷闷 vs 察察——治理精度判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C27-A",
+      "original_id": "C27-A",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "制度信任判据",
+      "description": "治理诊断判据：制度信任判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "制度",
+        "信任"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C27-B",
+      "original_id": "C27-B",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "威慑失效临界点判据",
+      "description": "治理诊断判据：威慑失效临界点判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C27-C",
+      "original_id": "C27-C",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "惩罚权分层判据",
+      "description": "治理诊断判据：惩罚权分层判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "惩罚"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C28-A",
+      "original_id": "C28-A",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "天道 vs 人道——两种分配机制判据",
+      "description": "治理诊断判据：天道 vs 人道——两种分配机制判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "分配"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C28-B",
+      "original_id": "C28-B",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "制度减法的三绝判据（19章）",
+      "description": "治理诊断判据：制度减法的三绝判据（19章）",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据",
+        "制度"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_06_C28-C",
+      "original_id": "C28-C",
+      "card_id": "card_06",
+      "card_name": "治理诊断",
+      "type": "governance",
+      "name": "素朴性判据",
+      "description": "治理诊断判据：素朴性判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "governance",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "governance"
+    },
+    {
+      "id": "card_07_C29-A",
+      "original_id": "C29-A",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "博弈类别识别",
+      "description": "博弈诊断判据：博弈类别识别",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "博弈"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C29-B",
+      "original_id": "C29-B",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "博弈类别识别",
+      "description": "博弈诊断判据：博弈类别识别",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "博弈"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C29-C",
+      "original_id": "C29-C",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "博弈类别识别",
+      "description": "博弈诊断判据：博弈类别识别",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "博弈"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C29-D",
+      "original_id": "C29-D",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "承诺可信度",
+      "description": "博弈诊断判据：承诺可信度",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C30-A",
+      "original_id": "C30-A",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "承诺可信度",
+      "description": "博弈诊断判据：承诺可信度",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C30-B",
+      "original_id": "C30-B",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "承诺可信度",
+      "description": "博弈诊断判据：承诺可信度",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C31-A",
+      "original_id": "C31-A",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "规则结构分析",
+      "description": "博弈诊断判据：规则结构分析",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "制度",
+        "结构"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C31-B",
+      "original_id": "C31-B",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "规则结构分析",
+      "description": "博弈诊断判据：规则结构分析",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "制度",
+        "结构"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C31-C",
+      "original_id": "C31-C",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "规则结构分析",
+      "description": "博弈诊断判据：规则结构分析",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "制度",
+        "结构"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C32-A",
+      "original_id": "C32-A",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "权力不对称",
+      "description": "博弈诊断判据：权力不对称",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "权力"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C32-B",
+      "original_id": "C32-B",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "权力不对称",
+      "description": "博弈诊断判据：权力不对称",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "权力"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C32-C",
+      "original_id": "C32-C",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "权力不对称",
+      "description": "博弈诊断判据：权力不对称",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "权力"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C33-A",
+      "original_id": "C33-A",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "利益隔离",
+      "description": "博弈诊断判据：利益隔离",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C33-B",
+      "original_id": "C33-B",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "利益隔离",
+      "description": "博弈诊断判据：利益隔离",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C34-A",
+      "original_id": "C34-A",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "利益隔离",
+      "description": "博弈诊断判据：利益隔离",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C34-B",
+      "original_id": "C34-B",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "博弈溢出效应",
+      "description": "博弈诊断判据：博弈溢出效应",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "博弈"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_07_C34-C",
+      "original_id": "C34-C",
+      "card_id": "card_07",
+      "card_name": "博弈诊断",
+      "type": "game",
+      "name": "博弈溢出效应",
+      "description": "博弈诊断判据：博弈溢出效应",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "game",
+        "操作判据",
+        "博弈"
+      ],
+      "weight": 0.5,
+      "domain": "game"
+    },
+    {
+      "id": "card_08_C35-A",
+      "original_id": "C35-A",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "方向层vs施工层分类",
+      "description": "层次穿透度诊断判据：方向层vs施工层分类",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C35-B",
+      "original_id": "C35-B",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "方向层vs施工层分类",
+      "description": "层次穿透度诊断判据：方向层vs施工层分类",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C35-C",
+      "original_id": "C35-C",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "方向层vs施工层分类",
+      "description": "层次穿透度诊断判据：方向层vs施工层分类",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C35-D",
+      "original_id": "C35-D",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "方向层vs施工层分类",
+      "description": "层次穿透度诊断判据：方向层vs施工层分类",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C36-A",
+      "original_id": "C36-A",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "E边vsE边穿透",
+      "description": "层次穿透度诊断判据：E边vsE边穿透",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C36-B",
+      "original_id": "C36-B",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "E边vsE边穿透",
+      "description": "层次穿透度诊断判据：E边vsE边穿透",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C36-C",
+      "original_id": "C36-C",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "E边vsE边穿透",
+      "description": "层次穿透度诊断判据：E边vsE边穿透",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C36-D",
+      "original_id": "C36-D",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "E边vsE边穿透",
+      "description": "层次穿透度诊断判据：E边vsE边穿透",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C37-A",
+      "original_id": "C37-A",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "约束不可行域意识",
+      "description": "层次穿透度诊断判据：约束不可行域意识",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C37-B",
+      "original_id": "C37-B",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "约束不可行域意识",
+      "description": "层次穿透度诊断判据：约束不可行域意识",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C37-C",
+      "original_id": "C37-C",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "约束不可行域意识",
+      "description": "层次穿透度诊断判据：约束不可行域意识",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C37-D",
+      "original_id": "C37-D",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "约束不可行域意识",
+      "description": "层次穿透度诊断判据：约束不可行域意识",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C38-A",
+      "original_id": "C38-A",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "失败条件",
+      "description": "层次穿透度诊断判据：失败条件",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C38-B",
+      "original_id": "C38-B",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "失败条件",
+      "description": "层次穿透度诊断判据：失败条件",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C38-C",
+      "original_id": "C38-C",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "失败条件",
+      "description": "层次穿透度诊断判据：失败条件",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C38-D",
+      "original_id": "C38-D",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "失败条件",
+      "description": "层次穿透度诊断判据：失败条件",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C39-A",
+      "original_id": "C39-A",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "判据可追踪性",
+      "description": "层次穿透度诊断判据：判据可追踪性",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C39-B",
+      "original_id": "C39-B",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "判据可追踪性",
+      "description": "层次穿透度诊断判据：判据可追踪性",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C39-C",
+      "original_id": "C39-C",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "判据可追踪性",
+      "description": "层次穿透度诊断判据：判据可追踪性",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_08_C39-D",
+      "original_id": "C39-D",
+      "card_id": "card_08",
+      "card_name": "层次穿透度诊断",
+      "type": "penetration",
+      "name": "判据可追踪性",
+      "description": "层次穿透度诊断判据：判据可追踪性",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L2",
+      "tags": [
+        "penetration",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "penetration"
+    },
+    {
+      "id": "card_09_PC1",
+      "original_id": "PC1",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "预测权判据",
+      "description": "权力形态诊断卡判据：预测权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "预测"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC2",
+      "original_id": "PC2",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "预测权判据",
+      "description": "权力形态诊断卡判据：预测权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "预测"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC3",
+      "original_id": "PC3",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "预测权判据",
+      "description": "权力形态诊断卡判据：预测权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "预测"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC4",
+      "original_id": "PC4",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "预测权判据",
+      "description": "权力形态诊断卡判据：预测权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "预测"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC5",
+      "original_id": "PC5",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "预测权判据",
+      "description": "权力形态诊断卡判据：预测权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "预测"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC6",
+      "original_id": "PC6",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "塑造权判据",
+      "description": "权力形态诊断卡判据：塑造权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC7",
+      "original_id": "PC7",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "塑造权判据",
+      "description": "权力形态诊断卡判据：塑造权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC8",
+      "original_id": "PC8",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "塑造权判据",
+      "description": "权力形态诊断卡判据：塑造权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC9",
+      "original_id": "PC9",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "塑造权判据",
+      "description": "权力形态诊断卡判据：塑造权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC10",
+      "original_id": "PC10",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "塑造权判据",
+      "description": "权力形态诊断卡判据：塑造权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC11",
+      "original_id": "PC11",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "壁垒权判据",
+      "description": "权力形态诊断卡判据：壁垒权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC12",
+      "original_id": "PC12",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "壁垒权判据",
+      "description": "权力形态诊断卡判据：壁垒权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC13",
+      "original_id": "PC13",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "壁垒权判据",
+      "description": "权力形态诊断卡判据：壁垒权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC14",
+      "original_id": "PC14",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "壁垒权判据",
+      "description": "权力形态诊断卡判据：壁垒权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC15",
+      "original_id": "PC15",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "壁垒权判据",
+      "description": "权力形态诊断卡判据：壁垒权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC16",
+      "original_id": "PC16",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "惩罚权判据",
+      "description": "权力形态诊断卡判据：惩罚权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "惩罚"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC17",
+      "original_id": "PC17",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "惩罚权判据",
+      "description": "权力形态诊断卡判据：惩罚权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "惩罚"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC18",
+      "original_id": "PC18",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "惩罚权判据",
+      "description": "权力形态诊断卡判据：惩罚权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "惩罚"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC19",
+      "original_id": "PC19",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "惩罚权判据",
+      "description": "权力形态诊断卡判据：惩罚权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "惩罚"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC20",
+      "original_id": "PC20",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "惩罚权判据",
+      "description": "权力形态诊断卡判据：惩罚权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据",
+        "惩罚"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC21",
+      "original_id": "PC21",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "解释权判据",
+      "description": "权力形态诊断卡判据：解释权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC22",
+      "original_id": "PC22",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "解释权判据",
+      "description": "权力形态诊断卡判据：解释权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC23",
+      "original_id": "PC23",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "解释权判据",
+      "description": "权力形态诊断卡判据：解释权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC24",
+      "original_id": "PC24",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "解释权判据",
+      "description": "权力形态诊断卡判据：解释权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC25",
+      "original_id": "PC25",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "解释权判据",
+      "description": "权力形态诊断卡判据：解释权判据",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC26",
+      "original_id": "PC26",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "极端集中度诊断",
+      "description": "权力形态诊断卡判据：极端集中度诊断",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC27",
+      "original_id": "PC27",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "极端集中度诊断",
+      "description": "权力形态诊断卡判据：极端集中度诊断",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_PC28",
+      "original_id": "PC28",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "极端集中度诊断",
+      "description": "权力形态诊断卡判据：极端集中度诊断",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_C40-D1",
+      "original_id": "C40-D1",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "极端集中度诊断",
+      "description": "权力形态诊断卡判据：极端集中度诊断",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_C40-D2",
+      "original_id": "C40-D2",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "极端集中度诊断",
+      "description": "权力形态诊断卡判据：极端集中度诊断",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_09_C40-D3",
+      "original_id": "C40-D3",
+      "card_id": "card_09",
+      "card_name": "权力形态诊断卡",
+      "type": "power",
+      "name": "成本外部化意识",
+      "description": "权力形态诊断卡判据：成本外部化意识",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "power",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "power"
+    },
+    {
+      "id": "card_10_N1-A",
+      "original_id": "N1-A",
+      "card_id": "card_10",
+      "card_name": "噪声结构",
+      "type": "noise",
+      "name": "噪声是残差还是信号？",
+      "description": "噪声结构判据：噪声是残差还是信号？",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L3",
+      "tags": [
+        "noise",
+        "启动判据",
+        "噪声"
+      ],
+      "weight": 0.5,
+      "domain": "noise"
+    },
+    {
+      "id": "card_10_N1-B",
+      "original_id": "N1-B",
+      "card_id": "card_10",
+      "card_name": "噪声结构",
+      "type": "noise",
+      "name": "噪声源识别",
+      "description": "噪声结构判据：噪声源识别",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L3",
+      "tags": [
+        "noise",
+        "启动判据",
+        "噪声"
+      ],
+      "weight": 0.5,
+      "domain": "noise"
+    },
+    {
+      "id": "card_10_N1-C",
+      "original_id": "N1-C",
+      "card_id": "card_10",
+      "card_name": "噪声结构",
+      "type": "noise",
+      "name": "噪声结构的动态变化",
+      "description": "噪声结构判据：噪声结构的动态变化",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L3",
+      "tags": [
+        "noise",
+        "启动判据",
+        "噪声",
+        "结构"
+      ],
+      "weight": 0.5,
+      "domain": "noise"
+    },
+    {
+      "id": "card_11_F1-A",
+      "original_id": "F1-A",
+      "card_id": "card_11",
+      "card_name": "断裂触发",
+      "type": "fracture",
+      "name": "知道但做不到卡在哪？",
+      "description": "断裂触发判据：知道但做不到卡在哪？",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "fracture",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "fracture"
+    },
+    {
+      "id": "card_11_F1-B",
+      "original_id": "F1-B",
+      "card_id": "card_11",
+      "card_name": "断裂触发",
+      "type": "fracture",
+      "name": "断裂触发的临界条件",
+      "description": "断裂触发判据：断裂触发的临界条件",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "fracture",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "fracture"
+    },
+    {
+      "id": "card_11_F1-C",
+      "original_id": "F1-C",
+      "card_id": "card_11",
+      "card_name": "断裂触发",
+      "type": "fracture",
+      "name": "断裂恢复路径",
+      "description": "断裂触发判据：断裂恢复路径",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "fracture",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "fracture"
+    },
+    {
+      "id": "card_12_R1-A",
+      "original_id": "R1-A",
+      "card_id": "card_12",
+      "card_name": "自反纠缠",
+      "type": "reflexive",
+      "name": "系统在适应你的分析了吗？",
+      "description": "自反纠缠判据：系统在适应你的分析了吗？",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "reflexive",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "reflexive"
+    },
+    {
+      "id": "card_12_R1-B",
+      "original_id": "R1-B",
+      "card_id": "card_12",
+      "card_name": "自反纠缠",
+      "type": "reflexive",
+      "name": "自反纠缠的L1-L3分级",
+      "description": "自反纠缠判据：自反纠缠的L1-L3分级",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "reflexive",
+        "操作判据",
+        "自反性"
+      ],
+      "weight": 0.5,
+      "domain": "reflexive"
+    },
+    {
+      "id": "card_12_R1-C",
+      "original_id": "R1-C",
+      "card_id": "card_12",
+      "card_name": "自反纠缠",
+      "type": "reflexive",
+      "name": "去纠缠方案",
+      "description": "自反纠缠判据：去纠缠方案",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "reflexive",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "reflexive"
+    },
+    {
+      "id": "card_13_T1-A",
+      "original_id": "T1-A",
+      "card_id": "card_13",
+      "card_name": "theta漂移追踪",
+      "type": "theta",
+      "name": "组织θ在漂移吗？",
+      "description": "theta漂移追踪判据：组织θ在漂移吗？",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L3",
+      "tags": [
+        "theta",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "theta"
+    },
+    {
+      "id": "card_13_T1-B",
+      "original_id": "T1-B",
+      "card_id": "card_13",
+      "card_name": "theta漂移追踪",
+      "type": "theta",
+      "name": "θ漂移的四步核算",
+      "description": "theta漂移追踪判据：θ漂移的四步核算",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L3",
+      "tags": [
+        "theta",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "theta"
+    },
+    {
+      "id": "card_13_T1-C",
+      "original_id": "T1-C",
+      "card_id": "card_13",
+      "card_name": "theta漂移追踪",
+      "type": "theta",
+      "name": "θ自检表",
+      "description": "theta漂移追踪判据：θ自检表",
+      "status": "active",
+      "o_up_status": "S",
+      "level": "L3",
+      "tags": [
+        "theta",
+        "启动判据"
+      ],
+      "weight": 0.5,
+      "domain": "theta"
+    },
+    {
+      "id": "card_14_M1-A",
+      "original_id": "M1-A",
+      "card_id": "card_14",
+      "card_name": "模型诊断",
+      "type": "model",
+      "name": "什么做不到？约束在哪？",
+      "description": "模型诊断判据：什么做不到？约束在哪？",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "model",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "model"
+    },
+    {
+      "id": "card_14_M1-B",
+      "original_id": "M1-B",
+      "card_id": "card_14",
+      "card_name": "模型诊断",
+      "type": "model",
+      "name": "三层诊断",
+      "description": "模型诊断判据：三层诊断",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "model",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "model"
+    },
+    {
+      "id": "card_14_M1-C",
+      "original_id": "M1-C",
+      "card_id": "card_14",
+      "card_name": "模型诊断",
+      "type": "model",
+      "name": "约束的本质分类",
+      "description": "模型诊断判据：约束的本质分类",
+      "status": "active",
+      "o_up_status": "O",
+      "level": "L3",
+      "tags": [
+        "model",
+        "操作判据"
+      ],
+      "weight": 0.5,
+      "domain": "model"
+    }
+  ],
+  "cards": [
+    {
+      "id": "card_01",
+      "name": "方向诊断",
+      "domain": "direction",
+      "description": "**操作场景**：我在哪？我的方向清晰吗？",
+      "criteria_count": 13,
+      "type": "direction"
+    },
+    {
+      "id": "card_02",
+      "name": "偏差校准",
+      "domain": "calibration",
+      "description": "**操作场景**：我的判断准吗？我掉坑里了吗？",
+      "criteria_count": 17,
+      "type": "calibration"
+    },
+    {
+      "id": "card_03",
+      "name": "饱和预警",
+      "domain": "saturation",
+      "description": "**操作场景**：该停了吗？资源够不够？还能支撑多久？",
+      "criteria_count": 12,
+      "type": "saturation"
+    },
+    {
+      "id": "card_04",
+      "name": "策略选择",
+      "domain": "strategy",
+      "description": "**操作场景**：往前冲还是迂回？攻还是守？怎么走最优路径？",
+      "criteria_count": 16,
+      "type": "strategy"
+    },
+    {
+      "id": "card_05",
+      "name": "弹性检测",
+      "domain": "resilience",
+      "description": "**操作场景**：我留有余地吗？系统够抗压吗？容错空间多大？",
+      "criteria_count": 8,
+      "type": "resilience"
+    },
+    {
+      "id": "card_06",
+      "name": "治理诊断",
+      "domain": "governance",
+      "description": "**操作场景**：这个系统/制度健康吗？哪里需要修补？",
+      "criteria_count": 15,
+      "type": "governance"
+    },
+    {
+      "id": "card_07",
+      "name": "博弈诊断",
+      "domain": "game",
+      "description": "**使用场景**：当你在谈判、合作、竞争或规则设计中，需要判断\"对方的承诺可信吗\"\"系统有没有隐性串通\"\"规则是不是在帮倒忙\"时，取这张卡。",
+      "criteria_count": 17,
+      "type": "game"
+    },
+    {
+      "id": "card_08",
+      "name": "层次穿透度诊断",
+      "domain": "penetration",
+      "description": "**核心问题**：我在读/写的东西，是在问方向对不对，还是在问路修好了没？",
+      "criteria_count": 20,
+      "type": "penetration"
+    },
+    {
+      "id": "card_09",
+      "name": "权力形态诊断卡",
+      "domain": "power",
+      "description": "**一句话定位**：当你在任何系统（AI模型/平台/组织/国家间关系）中遇到\"权力\"，但说不清权力具体落在哪里时——用这张卡。它把\"权力\"拆成了5个可判定的维度×7组判据，每个判据给你一个**是/否**判定点，最终用分数告诉你权力集中度的严重性。",
+      "criteria_count": 31,
+      "type": "power"
+    },
+    {
+      "id": "card_10",
+      "name": "噪声结构",
+      "domain": "noise",
+      "description": "**T算子工具卡#10/11/12** · 2026-07-01从涌现区晋级",
+      "criteria_count": 3,
+      "type": "noise"
+    },
+    {
+      "id": "card_11",
+      "name": "断裂触发",
+      "domain": "fracture",
+      "description": "**T算子工具卡#10/11/12** · 2026-07-01从涌现区晋级",
+      "criteria_count": 3,
+      "type": "fracture"
+    },
+    {
+      "id": "card_12",
+      "name": "自反纠缠",
+      "domain": "reflexive",
+      "description": "**T算子工具卡#10/11/12** · 2026-07-01从涌现区晋级",
+      "criteria_count": 3,
+      "type": "reflexive"
+    },
+    {
+      "id": "card_13",
+      "name": "theta漂移追踪",
+      "domain": "theta",
+      "description": "**T算子工具卡#13** · 2026-07-01新建",
+      "criteria_count": 3,
+      "type": "theta"
+    },
+    {
+      "id": "card_14",
+      "name": "模型诊断",
+      "domain": "model",
+      "description": "**T算子工具卡#14** · 2026-07-01新建",
+      "criteria_count": 3,
+      "type": "model"
+    }
+  ],
+  "call_graph": {
+    "edges": [
+      {
+        "id": 1,
+        "source": "Ch16·噪声最小化",
+        "target": "Ch56·挫锐解纷",
+        "mode": "模式1→",
+        "trigger_condition": "噪声检测完成",
+        "exit_condition": "降噪完成+连续2个正确判断",
+        "reference": "串联映射"
+      },
+      {
+        "id": 2,
+        "source": "Ch16·归根迭代",
+        "target": "Ch16·噪声检测",
+        "mode": "模式1→",
+        "trigger_condition": "迭代轮次确认",
+        "exit_condition": "迭代结果可复现",
+        "reference": "串联映射"
+      },
+      {
+        "id": 3,
+        "source": "Ch16·知常容",
+        "target": "Ch48·减法判据",
+        "mode": "模式3 ×3→",
+        "trigger_condition": "噪声降不下(3轮)",
+        "exit_condition": "容量恢复",
+        "reference": "串联映射"
+      },
+      {
+        "id": 4,
+        "source": "Ch44·三问优先级",
+        "target": "Ch48·减法判据",
+        "mode": "模式1→",
+        "trigger_condition": "优先级确定",
+        "exit_condition": "选择完成+24h无悔",
+        "reference": "串联映射"
+      },
+      {
+        "id": 5,
+        "source": "Ch44·过度偏好损失",
+        "target": "Ch9·饱和度信号",
+        "mode": "模式2 ∥",
+        "trigger_condition": "偏好过度+饱和同监测",
+        "exit_condition": "偏好回落+饱和消除",
+        "reference": "串联映射"
+      },
+      {
+        "id": 6,
+        "source": "Ch56·语言储备",
+        "target": "Ch16·噪声判据",
+        "mode": "模式1→",
+        "trigger_condition": "语言边界识别",
+        "exit_condition": "边界建立确认",
+        "reference": "串联映射"
+      },
+      {
+        "id": 7,
+        "source": "Ch56·挫锐解纷",
+        "target": "Ch4·界面平滑化",
+        "mode": "模式2 ∥",
+        "trigger_condition": "冲突调解时并行",
+        "exit_condition": "拆解完成或换策略",
+        "reference": "串联映射"
+      },
+      {
+        "id": 8,
+        "source": "Ch48·为学vs为道",
+        "target": "Ch44·三问优先级",
+        "mode": "模式1→",
+        "trigger_condition": "分配决策后",
+        "exit_condition": "72h内使用验证",
+        "reference": "串联映射"
+      },
+      {
+        "id": 9,
+        "source": "Ch48·冗余清理",
+        "target": "Ch44·三问优先级",
+        "mode": "模式1→",
+        "trigger_condition": "清理方向确定",
+        "exit_condition": "待读≤10且3天无悔",
+        "reference": "串联映射"
+      },
+      {
+        "id": 10,
+        "source": "Ch48·无事判据",
+        "target": "Ch44·三问优先级",
+        "mode": "模式3 ×3→",
+        "trigger_condition": "减法无效(3轮)",
+        "exit_condition": "治理层级稳定",
+        "reference": "串联映射"
+      },
+      {
+        "id": 11,
+        "source": "Ch9·饱和度信号",
+        "target": "Ch16·噪声判据",
+        "mode": "模式1→",
+        "trigger_condition": "饱和信号检测",
+        "exit_condition": "饱和度回落基线",
+        "reference": "串联映射"
+      },
+      {
+        "id": 12,
+        "source": "Ch9·优势退化预测",
+        "target": "Ch48·减法判据",
+        "mode": "模式2 ∥",
+        "trigger_condition": "优势退化+冗余并行",
+        "exit_condition": "预测验证或修正",
+        "reference": "串联映射"
+      },
+      {
+        "id": 13,
+        "source": "Ch9·退出决策",
+        "target": "直接退出",
+        "mode": "模式1→",
+        "trigger_condition": "饱和信号OK",
+        "exit_condition": "退出确认+24h无悔",
+        "reference": "串联映射"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "Ch16·噪声最小化",
+        "label": "Ch16·噪声最小化",
+        "layer": "S",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch56·挫锐解纷",
+        "label": "Ch56·挫锐解纷",
+        "layer": "O",
+        "in_degree": 1,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch16·归根迭代",
+        "label": "Ch16·归根迭代",
+        "layer": "O",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch16·噪声检测",
+        "label": "Ch16·噪声检测",
+        "layer": "P",
+        "in_degree": 1,
+        "out_degree": 0
+      },
+      {
+        "id": "Ch16·知常容",
+        "label": "Ch16·知常容",
+        "layer": "O",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch48·减法判据",
+        "label": "Ch48·减法判据",
+        "layer": "P",
+        "in_degree": 3,
+        "out_degree": 0
+      },
+      {
+        "id": "Ch44·三问优先级",
+        "label": "Ch44·三问优先级",
+        "layer": "O",
+        "in_degree": 3,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch44·过度偏好损失",
+        "label": "Ch44·过度偏好损失",
+        "layer": "O",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch9·饱和度信号",
+        "label": "Ch9·饱和度信号",
+        "layer": "P",
+        "in_degree": 1,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch56·语言储备",
+        "label": "Ch56·语言储备",
+        "layer": "O",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch16·噪声判据",
+        "label": "Ch16·噪声判据",
+        "layer": "P",
+        "in_degree": 2,
+        "out_degree": 0
+      },
+      {
+        "id": "Ch4·界面平滑化",
+        "label": "Ch4·界面平滑化",
+        "layer": "O",
+        "in_degree": 1,
+        "out_degree": 0
+      },
+      {
+        "id": "Ch48·为学vs为道",
+        "label": "Ch48·为学vs为道",
+        "layer": "P",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch48·冗余清理",
+        "label": "Ch48·冗余清理",
+        "layer": "P",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch48·无事判据",
+        "label": "Ch48·无事判据",
+        "layer": "P",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch9·优势退化预测",
+        "label": "Ch9·优势退化预测",
+        "layer": "O",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "Ch9·退出决策",
+        "label": "Ch9·退出决策",
+        "layer": "O",
+        "in_degree": 0,
+        "out_degree": 1
+      },
+      {
+        "id": "直接退出",
+        "label": "直接退出",
+        "layer": "P",
+        "in_degree": 1,
+        "out_degree": 0
+      },
+      {
+        "id": "Ch48·减法(三合一)",
+        "label": "Ch48·减法(三合一)",
+        "layer": "S",
+        "in_degree": 0,
+        "out_degree": 0
+      },
+      {
+        "id": "Ch9·饱和信号",
+        "label": "Ch9·饱和信号",
+        "layer": "S",
+        "in_degree": 0,
+        "out_degree": 0
+      }
+    ]
+  }
+}
